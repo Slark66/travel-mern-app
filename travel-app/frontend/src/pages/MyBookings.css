@@ -1,0 +1,125 @@
+.my-bookings__hero {
+  background: linear-gradient(135deg, var(--secondary) 0%, #16213e 100%);
+  padding: 140px 20px 60px;
+  text-align: center;
+}
+
+.my-bookings__hero h1 {
+  font-size: 3rem;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.my-bookings__hero h1 span { color: var(--primary-light); }
+.my-bookings__hero p { color: rgba(255,255,255,0.7); }
+
+.my-bookings__content {
+  padding: 60px 20px;
+}
+
+.bookings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.booking-card-item {
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.booking-card-item__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.booking-card-item__header h3 {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.booking-id {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.booking-status {
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+.booking-card-item__details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  padding: 20px 24px;
+}
+
+.booking-detail {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.booking-detail i { color: var(--primary); font-size: 1rem; }
+
+.booking-card-item__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: var(--light-bg);
+  border-top: 1px solid var(--border);
+}
+
+.booking-total span:first-child {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.total-amount {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--primary);
+  font-family: 'Playfair Display', serif;
+}
+
+.no-bookings, .auth-required {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.no-bookings i, .auth-required i {
+  font-size: 4rem;
+  color: var(--primary);
+  opacity: 0.4;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.no-bookings h3, .auth-required h2 {
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+}
+
+.no-bookings p, .auth-required p {
+  color: var(--text-muted);
+  margin-bottom: 28px;
+}
+
+@media (max-width: 768px) {
+  .bookings-grid { grid-template-columns: 1fr; }
+}
